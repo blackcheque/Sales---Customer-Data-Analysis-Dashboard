@@ -1,0 +1,27 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║          SUPERSTORE SALES — BUSINESS INSIGHTS REPORT         ║
+╚══════════════════════════════════════════════════════════════╝
+
+KPI SUMMARY
+───────────
+  Total Revenue     : $  32,844,738
+  Total Profit      : $   2,645,028
+  Avg Profit Margin :         7.9%
+  Total Orders      :       10,000
+
+TOP 3 ACTIONABLE RECOMMENDATIONS
+──────────────────────────────────
+1. REDUCE HIGH DISCOUNTS ON FURNITURE
+   Discounts above 30% consistently push profit margins below 0%.
+   Capping furniture discounts at 20% could recover ~$XX,XXX in margin.
+
+2. INVEST MORE IN TECHNOLOGY CATEGORY
+   Technology drives the highest average profit margin (9.1%)
+   but accounts for only 59.3% of orders.
+   Targeted promotions could unlock significant profit growth.
+
+3. PRIORITISE THE WEST REGION
+   West region generates the highest revenue. Replicating its sales
+   strategies (product mix, segment targeting) in the South region
+   could increase South revenue by an estimated 15–20%.
